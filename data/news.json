@@ -2,6 +2,56 @@
  "source": "https://artale.live/tw/news",
  "posts": [
   {
+   "id": "hc2q9u1rdducvoddpta4s7fr",
+   "title": "12/8（二）Artale World 維護公告",
+   "date": "2026.12.07",
+   "category": "maintenance",
+   "label": "維護",
+   "pinned": false,
+   "url": "https://artale.live/tw/news/hc2q9u1rdducvoddpta4s7fr",
+   "posted": "2026.12.07 16:31",
+   "cover": "https://d2lkl8esdt2p15.cloudfront.net/news/thumbnails/dh1zdsbxrejvqgm39sxwivg7.webp",
+   "intro": [
+    "為了提供更穩定的服務，我們將進行維護，請參考以下公告說明。"
+   ],
+   "sections": [
+    {
+     "heading": "維護時間",
+     "items": [
+      "12/8(二) 08:00 ~ 10:00(GMT+8)",
+      "※ 維護時間可能會依實際情況有所調整，如有變動將另行公告通知。"
+     ],
+     "images": [],
+     "tables": []
+    },
+    {
+     "heading": "維護內容",
+     "items": [
+      "PC／手機版共通",
+      "第五週馬萊尼西亞島＆楓幣機器怪物技能書掉落率 UP！",
+      "突襲BOSS主要道具掉落率 UP活動結束",
+      "部分禮包結束販售",
+      "其他遊戲內容優化"
+     ],
+     "images": [],
+     "tables": []
+    },
+    {
+     "heading": "維護影響",
+     "items": [
+      "PC／手機版共通",
+      "維護期間將無法進入 Artale World",
+      "若於維護期間仍處於登入狀態，系統將顯示錯誤訊息，並可能強制中斷連線"
+     ],
+     "images": [],
+     "tables": []
+    }
+   ],
+   "images": [],
+   "v": 3,
+   "first_seen": "2026-12-07T09:31:39Z"
+  },
+  {
    "id": "f018ms0099r3xt5z8c5antyd",
    "title": "12/04（五）本週違規制裁紀錄",
    "date": "2026.12.04",
@@ -7438,5 +7488,5 @@
    "first_seen": "2026-11-19T17:55:41Z"
   }
  ],
- "updated": "2026-12-04T09:11:58Z"
+ "updated": "2026-12-07T09:31:40Z"
 }
