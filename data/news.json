@@ -2,6 +2,22 @@
  "source": "https://artale.live/tw/news",
  "posts": [
   {
+   "id": "hxch2yqrqwn62fvdvhtj1orf",
+   "title": "12/11（五）本週違規制裁紀錄",
+   "date": "2026.12.11",
+   "category": "sanction",
+   "label": "制裁",
+   "pinned": false,
+   "url": "https://artale.live/tw/news/hxch2yqrqwn62fvdvhtj1orf",
+   "posted": "2026.12.11 16:30",
+   "cover": "",
+   "intro": [],
+   "sections": [],
+   "images": [],
+   "v": 3,
+   "first_seen": "2026-12-11T09:26:44Z"
+  },
+  {
    "id": "sf139umeyphdvr6ixap16qqg",
    "title": "12/8（二）Artale World 更新公告",
    "date": "2026.12.08",
@@ -8240,5 +8256,5 @@
    "first_seen": "2026-11-19T17:55:41Z"
   }
  ],
- "updated": "2026-12-08T01:15:47Z"
+ "updated": "2026-12-11T09:26:45Z"
 }
