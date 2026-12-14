@@ -2,6 +2,60 @@
  "source": "https://artale.live/tw/news",
  "posts": [
   {
+   "id": "ktygl9om7mdekwf8865qqvmd",
+   "title": "12/15（二）Artale World 維護公告",
+   "date": "2026.12.14",
+   "category": "maintenance",
+   "label": "維護",
+   "pinned": false,
+   "url": "https://artale.live/tw/news/ktygl9om7mdekwf8865qqvmd",
+   "posted": "2026.12.14 16:49",
+   "cover": "https://d2lkl8esdt2p15.cloudfront.net/news/thumbnails/d0j0e3tyy4aixrytia4pyj3l.webp",
+   "intro": [
+    "為了提供更穩定的服務，我們將進行維護，請參考以下公告說明。"
+   ],
+   "sections": [
+    {
+     "heading": "維護時間",
+     "items": [
+      "12/15(二) 08:00 ~ 11:00(GMT+8)",
+      "※ 維護時間可能會依實際情況有所調整，如有變動將另行公告通知。"
+     ],
+     "images": [],
+     "tables": []
+    },
+    {
+     "heading": "維護內容",
+     "items": [
+      "PC／手機版共通",
+      "《Artale 聖誕跨年夜活動》正式開跑",
+      "全新內容正式登場",
+      "打造專屬風格！推出「時裝」裝備",
+      "新增時裝專用欄位及背包 UI 改版",
+      "購物商場改版",
+      "更加便利的 Artale 官方網站「排行榜」頁面",
+      "部分禮包結束販售",
+      "其他遊戲內容優化"
+     ],
+     "images": [],
+     "tables": []
+    },
+    {
+     "heading": "維護影響",
+     "items": [
+      "PC／手機版共通",
+      "維護期間將無法進入 Artale World",
+      "若於維護期間仍處於登入狀態，系統將顯示錯誤訊息，並可能強制中斷連線"
+     ],
+     "images": [],
+     "tables": []
+    }
+   ],
+   "images": [],
+   "v": 3,
+   "first_seen": "2026-12-14T09:39:08Z"
+  },
+  {
    "id": "hxch2yqrqwn62fvdvhtj1orf",
    "title": "12/11（五）本週違規制裁紀錄",
    "date": "2026.12.11",
@@ -8256,5 +8310,5 @@
    "first_seen": "2026-11-19T17:55:41Z"
   }
  ],
- "updated": "2026-12-11T09:26:45Z"
+ "updated": "2026-12-14T09:39:09Z"
 }
