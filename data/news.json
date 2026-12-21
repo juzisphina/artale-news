@@ -2,6 +2,57 @@
  "source": "https://artale.live/tw/news",
  "posts": [
   {
+   "id": "hjtbh86agqcl9wk9zbl1xhan",
+   "title": "12/22（二）Artale World 維護公告",
+   "date": "2026.12.21",
+   "category": "maintenance",
+   "label": "維護",
+   "pinned": false,
+   "url": "https://artale.live/tw/news/hjtbh86agqcl9wk9zbl1xhan",
+   "posted": "2026.12.21 17:38",
+   "cover": "https://d2lkl8esdt2p15.cloudfront.net/news/thumbnails/kquk9sf98fs33p88fc6hq7du.webp",
+   "intro": [
+    "為了提供更穩定的服務，我們將進行維護，請參考以下公告說明。"
+   ],
+   "sections": [
+    {
+     "heading": "維護時間",
+     "items": [
+      "12/22(二) 08:00 ~ 11:00(GMT+8)",
+      "※ 維護時間可能會依實際情況有所調整，如有變動將另行公告通知。"
+     ],
+     "images": [],
+     "tables": []
+    },
+    {
+     "heading": "維護內容",
+     "items": [
+      "PC／手機版共通",
+      "全新地區｢昭和村｣登場！",
+      "全新突襲｢困難殘暴炎魔｣登場！",
+      "推出全新時裝裝備",
+      "部分禮包結束販售",
+      "其他遊戲內容優化"
+     ],
+     "images": [],
+     "tables": []
+    },
+    {
+     "heading": "維護內容",
+     "items": [
+      "PC／手機版共通",
+      "維護期間將無法進入 Artale World",
+      "若於維護期間仍處於登入狀態，系統將顯示錯誤訊息，並可能強制中斷連線"
+     ],
+     "images": [],
+     "tables": []
+    }
+   ],
+   "images": [],
+   "v": 3,
+   "first_seen": "2026-12-21T18:51:08Z"
+  },
+  {
    "id": "y9w3820y924wsz0yees2wt35",
    "title": "12/18（五）本週違規制裁紀錄",
    "date": "2026.12.18",
@@ -9668,5 +9719,5 @@
    "first_seen": "2026-11-19T17:55:41Z"
   }
  ],
- "updated": "2026-12-18T08:50:56Z"
+ "updated": "2026-12-21T18:51:09Z"
 }
