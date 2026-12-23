@@ -2,6 +2,25 @@
  "source": "https://artale.live/tw/news",
  "posts": [
   {
+   "id": "q3budhc7m8j4tgeevezucagw",
+   "title": "12/23（三）間歇性無法登入遊戲公告",
+   "date": "2026.12.23",
+   "category": "update",
+   "label": "更新",
+   "pinned": false,
+   "url": "https://artale.live/tw/news/q3budhc7m8j4tgeevezucagw",
+   "posted": "2026.12.23 17:42",
+   "cover": "",
+   "intro": [
+    "目前確認到遊戲出現間歇性無法登入的情況，我們已向楓之谷世界 (MSW) 平台方反映此問題， 目前平台相關負責人員正在進行確認。",
+    "為了讓各位冒險家能夠順暢地進行遊戲，將會盡快恢復正常服務。"
+   ],
+   "sections": [],
+   "images": [],
+   "v": 3,
+   "first_seen": "2026-12-23T16:29:00Z"
+  },
+  {
    "id": "x7t29ycequjfgwt5wclzxc8w",
    "title": "12/22（二）Artale World 困難殘暴炎魔活動公告",
    "date": "2026.12.22",
@@ -10385,5 +10404,5 @@
    "first_seen": "2026-11-19T17:55:41Z"
   }
  ],
- "updated": "2026-12-22T15:46:44Z"
+ "updated": "2026-12-23T16:29:01Z"
 }
