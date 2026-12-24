@@ -2,6 +2,22 @@
  "source": "https://artale.live/tw/news",
  "posts": [
   {
+   "id": "euy2yx06ey1i0v9dsw6cipdu",
+   "title": "12/24（四）本週違規制裁紀錄",
+   "date": "2026.12.24",
+   "category": "sanction",
+   "label": "制裁",
+   "pinned": false,
+   "url": "https://artale.live/tw/news/euy2yx06ey1i0v9dsw6cipdu",
+   "posted": "2026.12.24 16:26",
+   "cover": "",
+   "intro": [],
+   "sections": [],
+   "images": [],
+   "v": 3,
+   "first_seen": "2026-12-24T08:41:47Z"
+  },
+  {
    "id": "q3budhc7m8j4tgeevezucagw",
    "title": "12/23（三）間歇性無法登入遊戲公告",
    "date": "2026.12.23",
@@ -10404,5 +10420,5 @@
    "first_seen": "2026-11-19T17:55:41Z"
   }
  ],
- "updated": "2026-12-23T16:29:01Z"
+ "updated": "2026-12-24T08:41:48Z"
 }
